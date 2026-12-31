@@ -4,6 +4,19 @@
 
 本仓库包含该片的 **SVG 场景引擎、40 镜头分镜脚本与 JSON、渲染与编码脚本、音效合成代码、地图数据与标准地图源文件、完整三语参考来源库**。成片规格：`1920×1080 / 30 fps / H.264 High (CRF 15, BT.709) / AAC 48 kHz`，时长 `159.895 s`。
 
+## 成片下载与完整离线包（GitHub Releases）
+
+**[→ 前往 Release v7.0 下载页面](https://github.com/Steven-Peng-ZM/three-courses-one-grid/releases/tag/v7.0)**
+
+| 附件 | 大小 | 说明 |
+|---|---|---|
+| `final_with_bgm_v7.mp4` | 85.37 MiB | **V7 最终原片**（带《We Never》Remix 配乐与音效，4,797 帧完整成片） |
+| `final_sfx_only_v7.mp4` | 84.26 MiB | **纯音效备用版**（不含第三方配乐，便于平台曲库叠乐） |
+| `runtime-assets.zip` | 32.52 MiB | **完整离线运行资源包**（两款大体积中文字体 + 原始地图 GeoJSON + 标准地图源 SVG，解压到仓库根目录即可离线渲染） |
+| `SHA256SUMS.txt` | 264 B | 上述文件的 SHA-256 完整性校验值 |
+
+> 说明：成品视频与压缩资源包托管在 Release 附件中（单文件上限 2 GB），以保持 git 仓库本体轻量（约 7.6 MB）。仓库正文已内置预生成地图 JS 和 4 款小体积字体；不想解压 zip 也可以直接运行 `python tools/fetch_large_assets.py` 拉取大字体。
+
 ## 画面预览（直接抽自最终 V7 母版帧）
 
 | | |
