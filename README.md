@@ -30,11 +30,11 @@
 ```text
 engine/                 核心渲染引擎（scenes.js / shots_a.js / shots_b.js / index.html）
   data/                 预生成 mapdata.js、j25_standard_map.js 及源 GeoJSON（开箱可用）
-  fonts/                开源字体文件（SIL OFL 1.1）
+  fonts/                开源字体文件（SIL OFL 1.1；两款大体积中文字体由脚本一键拉取）
   render.py             Playwright 多进程逐帧渲染与版面安全区审计
   prep_maps.py          由原始 GeoJSON 重新生成 mapdata.js 的脚本
 storyboard/             40 镜头分镜脚本（Markdown + JSON）
-assets/maps/            自然资源部 1∶740 万标准地图源 SVG（GS(2023)2767号，未改国界）
+assets/maps/            中国标准地图底图说明（审图号 GS(2023)2767号，预生成 JS 已内置）
 refs/                   BGM 逐拍时间数据（不含音频文件）
 tools/                  音效合成、字体子集化、通用编码封装脚本
 docs/preview/           README 预览图（取自 V7 母版帧）
@@ -49,16 +49,19 @@ references/             109 条去重参考 URL 结构化数据
 pip install -r requirements.txt
 playwright install chromium   # 可选；默认直接调用本机 Chrome，可用 CHROME_PATH 指定路径
 
-# 1) 渲染代表性静帧与联系表（推荐先跑这条验证字体与浏览器）
+# 1) 拉取两款大体积开源中文字体（思源宋体/思源黑体，已含在 .gitignore 之外的必要运行字体）
+python tools/fetch_large_assets.py
+
+# 2) 渲染代表性静帧与联系表（推荐先跑这条验证字体与浏览器）
 python engine/render.py --sheet
 
-# 2) 渲染任意时间点静帧（单位：秒）
+# 3) 渲染任意时间点静帧（单位：秒）
 python engine/render.py --stills 18.8,37.3,96.5 --stills-out build/my_stills
 
-# 3) 渲染全部 4,797 帧（耗时取决于 CPU 核数与 --jobs；--clip 10 20 可只渲染 10~20 秒片段）
+# 4) 渲染全部 4,797 帧（耗时取决于 CPU 核数与 --jobs；--clip 10 20 可只渲染 10~20 秒片段）
 python engine/render.py --video --jobs 8 --frames build/frames
 
-# 4) 编码为 MP4（纯音效轨需先用 tools/build_audio_v5.py 生成；不带 --audio 则输出无声视频）
+# 5) 编码为 MP4（纯音效轨需先用 tools/build_audio_v5.py 生成；不带 --audio 则输出无声视频）
 python tools/encode_video.py --frames build/frames --num-frames 4797 --out build/master.mp4
 ```
 

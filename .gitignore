@@ -1,0 +1,29 @@
+# Render caches & intermediate masters (tens of GB)
+build/
+backup_*/
+qc_*/
+stills/
+audio/
+
+# Music & media files (copyrighted BGM is not redistributed)
+*.mp3
+*.wav
+*.m4a
+*.mp4
+!docs/media/*.mp4
+
+# Python / local third-party package caches
+__pycache__/
+*.pyc
+tools/pylibs/
+.venv/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Large assets downloaded via tools/fetch_large_assets.py
+engine/fonts/NotoSerifSC.ttf
+engine/fonts/NotoSansSC.ttf
+engine/data/ne_10m.geojson
+engine/data/ne_10m_lakes.geojson
