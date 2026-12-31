@@ -1,16 +1,32 @@
-MIT License
+MIT Non-Commercial License (MIT-NC)
+SPDX-License-Identifier: LicenseRef-MIT-NC
 
-Copyright (c) 2026 three-courses-one-grid contributors
+Copyright (c) 2026 Steven-Peng-ZM
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, merge, and distribute the Software, subject to the following
+conditions (including the Non-Commercial Restriction below):
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Non-Commercial Restriction. The Software and derivative works thereof may
+   be used and distributed SOLELY FOR NON-COMMERCIAL PURPOSES, unless prior
+   express written permission has been obtained from the copyright holder.
+   "Non-Commercial Purposes" means personal study, non-commercial academic
+   research, classroom teaching, and non-profit educational or public-welfare
+   science communication. For the avoidance of doubt, commercial purposes
+   include, without limitation: incorporation into commercial software or
+   paid products/services; commercial software development or outsourcing
+   for third parties; enterprise production deployment for profit-making
+   operations; and production of courses or media sold or licensed for a fee.
+
+2. Notices and License Preservation. The above copyright notice, this
+   permission notice (including the Non-Commercial Restriction), and the
+   warranty disclaimer below shall be included in all copies or substantial
+   portions of the Software. Substantial modifications must be noted.
+
+3. Scope. This License applies to the original source code and scripts in
+   this repository. Third-party fonts, geographic data, standard maps, and
+   music are governed by their respective terms (see THIRD_PARTY_NOTICES.md).
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
@@ -20,6 +36,21 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Note: This MIT License applies to original code only. Third-party fonts,
-geographic data, standard maps, and music rights are governed separately;
-see THIRD_PARTY_NOTICES.md.
+---------------------------------------------------------------------
+中文参考译文（若中英文理解不一致，以英文条款为准）：
+
+MIT 非商业许可（MIT-NC）：版权人特此免费授权任何获得本软件副本的人，在
+遵守以下非商业限制的前提下使用、复制、修改、合并与分发本软件：
+
+1. 仅限非商业用途：除非事先取得版权人的明确书面授权，本软件及其衍生作品
+   仅可用于非商业目的（包括个人学习、非商业学术研究、课堂教学及非营利的
+   教育/公益科普）。商业用途包括但不限于：集成进收费软件或商业产品/服务、
+   为他人提供商业软件开发或外包、企业以盈利为目的的商业部署、制作收费或
+   授权收费的培训课程与媒体内容。
+2. 保留声明：所有副本或实质性部分必须保留上述版权声明、本许可声明（含
+   非商业限制）与免责条款；做出实质性修改须加以说明。
+3. 适用范围：本许可仅适用于仓库中的原创源代码与脚本。第三方字体、地理
+   数据、标准地图与音乐分别遵循其各自许可与规定（见 THIRD_PARTY_NOTICES.md）。
+
+本软件按“原样”提供，不作任何明示或默示担保。在任何情况下，作者或版权人
+均不对因本软件或使用本软件而产生的任何索赔、损害或其他责任承担责任。
